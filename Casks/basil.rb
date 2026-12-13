@@ -1,6 +1,6 @@
 cask "basil" do
-  version "1.0.4"
-  sha256 "59b8f480891fae083a1f1ddade8f290ea8b6b690e5cf9fc5d75933594e3d0b87"
+  version "1.1.2"
+  sha256 "1a641c094e514eb35c3c6290d64ae34bb7477ecef5ef8683c6b81875137a9410"
 
   url "https://github.com/stratten/Basil_OS/releases/download/v#{version}/Basil.dmg"
   name "Basil"
